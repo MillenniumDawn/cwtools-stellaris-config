@@ -178,7 +178,7 @@ cosmic_storm_mission = {
 }
 
 enums = {
-	complex_enum[event_chain_counter] = {
+	complex_enum[storm_mission_counter] = {
 		path = "game/common/missions"
 		name = {
 			counter = {

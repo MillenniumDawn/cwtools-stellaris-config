@@ -15,7 +15,7 @@ alias[effect:create_starbase] = {
 	## cardinality = 1..1
 	size = <ship_size.starbase>
 	## cardinality = 0..1
-	design = <global_starbase_design>
+	design = <global_ship_design>
 	## cardinality = 0..100
 	module = <starbase_module>
 	## cardinality = 0..100
@@ -1121,7 +1121,6 @@ alias[effect:change_planet_size] = int_value_field
 alias[effect:set_name] = random
 alias[effect:set_name] = scope[any]
 alias[effect:set_name] = localisation
-alias[effect:set_name] = <target>
 alias[effect:set_name] = {
 	## required
 	## cardinality = 1..1
